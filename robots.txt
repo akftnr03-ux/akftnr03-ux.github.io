@@ -19,3 +19,4 @@ User-agent: Yeti
 Allow: /
 
 Sitemap: https://seryeoncompany.com/sitemap.xml
+Sitemap: https://seryeoncompany.com/rss.xml
