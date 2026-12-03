@@ -673,6 +673,16 @@ section.rd{background:radial-gradient(900px 620px at 92% 0%,#7A5232 0%,rgba(122,
 .mat figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(20,14,10,.78);color:#FFFFFF;font-size:14px;font-weight:600;padding:8px 12px;border-radius:12px;line-height:1.4}
 .mat4{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
 .mat4 span{background:#FFFFFF;border-radius:99px;padding:9px 16px;font-weight:700;font-size:15px;box-shadow:inset 0 0 0 1px var(--line)}
+.wd .gal img{aspect-ratio:1/1}.wd .gal img:first-child{aspect-ratio:16/9}
+.bul{margin-top:64px;text-align:center}
+.bulh{font-size:24px;font-weight:800;letter-spacing:-.02em;margin:0 0 22px;color:#FFFFFF}
+.bulg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.bulg figure{margin:0;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1/1;box-shadow:0 14px 30px rgba(0,0,0,.35),inset 0 0 0 1px rgba(255,255,255,.08)}
+.bulg img{width:100%;height:100%;object-fit:cover;display:block}
+.bulg figcaption{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(20,14,10,.8);color:#FFFFFF;font-size:13px;font-weight:600;padding:6px 8px;border-radius:10px;line-height:1.35}
+.buln{margin:16px 0 0;font-size:14px;color:rgba(255,255,255,.55)}
+@media (max-width:860px){.bulg{grid-template-columns:repeat(3,minmax(0,1fr))}.bulh{font-size:20px}}
+@media (max-width:520px){.bulg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:860px){.mat{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.fb .facts dd{font-size:26px;white-space:nowrap}.fb .facts dd small{font-size:14px}}
 </style>
@@ -738,7 +748,10 @@ section.rd{background:radial-gradient(900px 620px at 92% 0%,#7A5232 0%,rgba(122,
 <div class="wd"><div><p class="ask">장어집 · 숯불갈비집이라면</p><p class="ans">화로 자리를 <em>공장에서</em><br>NC 타공으로 뚫습니다</p>
 <p style="color:rgba(255,255,255,.78);font-size:17px;line-height:1.75;margin:0">쓰실 장비 모델과 치수만 알려 주시면 그대로 뚫어 드립니다. 테이블 아래 배기관 자리까지 잡아서, 다리와 프레임 위치를 처음부터 배기관을 피해서 짭니다.</p>
 <ul><li><b>상담 첫 순서</b>메뉴부터 듣기</li><li><b>NC 타공</b>장비 치수 그대로 화로 자리</li><li><b>배기관</b>프레임이 피해 가도록 설계</li><li><b>다리</b>상판 소재 · 무게에 맞춰 먼저 결정</li><li><b>한 벌</b>식탁과 의자를 함께</li><li><b>소량 추가</b>몇 개만 더 필요할 때도</li></ul></div>
-<div class="gal"><img src="img/g26.webp" alt="식당에 납품한 테이블과 의자" width="1200" height="1600" loading=lazy decoding="async"><img src="img/g24.webp" alt="식당 테이블과 벤치" width="1200" height="1600" loading=lazy decoding="async"><img src="img/g28.webp" alt="식당 홀 테이블 배치" width="1200" height="1600" loading=lazy decoding="async"></div></div>
+<div class="gal"><img src="img/b04.webp" alt="화로와 상판 사이 틈 없이 타공한 원목 테이블" width="1024" height="1024" loading=lazy decoding="async"><img src="img/b05.webp" alt="테이블 아래로 지나가는 배기관" width="1024" height="1024" loading=lazy decoding="async"><img src="img/b01.webp" alt="원목 상판 불판 테이블" width="1024" height="1024" loading=lazy decoding="async"></div></div>
+<div class="bul"><p class="bulh">상판 소재 × 화로 모양, 메뉴에 맞춰 조합합니다</p>
+<div class="bulg"><figure><img src="img/t02.webp" alt="원형 화로와 대리석 무늬 상판" width="1200" height="1200" loading=lazy decoding="async"><figcaption>원형 화로 · 대리석 무늬</figcaption></figure><figure><img src="img/t03.webp" alt="사각 그릴과 원목 상판" width="1200" height="1200" loading=lazy decoding="async"><figcaption>사각 그릴 · 원목</figcaption></figure><figure><img src="img/t05.webp" alt="원형 숯불 화로와 돌 무늬 상판" width="1200" height="1200" loading=lazy decoding="async"><figcaption>숯불 화로 · 돌 무늬</figcaption></figure><figure><img src="img/b02.webp" alt="원형 로스터와 세라믹 상판" width="1024" height="1024" loading=lazy decoding="async"><figcaption>원형 로스터 · 세라믹</figcaption></figure><figure><img src="img/t09.webp" alt="사각 주물판과 돌 무늬 상판" width="1200" height="1200" loading=lazy decoding="async"><figcaption>사각 주물판 · 돌 무늬</figcaption></figure><figure><img src="img/b12.webp" alt="돌 무늬 긴 테이블과 사각 화로" width="1024" height="1024" loading=lazy decoding="async"><figcaption>긴 테이블 · 사각 화로</figcaption></figure></div>
+<p class="buln">조합 예시 이미지입니다. 실제 화로 크기와 상판은 상담 때 장비 모델·치수에 맞춰 정합니다</p></div>
 </div></section>
 
 <section class="wh" id="who"><div class="in">
