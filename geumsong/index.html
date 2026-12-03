@@ -683,6 +683,49 @@ section.rd{background:radial-gradient(900px 620px at 92% 0%,#7A5232 0%,rgba(122,
 .buln{margin:16px 0 0;font-size:14px;color:rgba(255,255,255,.55)}
 @media (max-width:860px){.bulg{grid-template-columns:repeat(3,minmax(0,1fr))}.bulh{font-size:20px}}
 @media (max-width:520px){.bulg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stp4{list-style:none;padding:0;margin:40px auto 0;max-width:860px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.stp4::before{content:"";position:absolute;left:12.5%;right:12.5%;top:27px;height:2px;background:linear-gradient(90deg,#D8C6B2,#D8C6B2 70%,#B56D27)}
+.stp4 li{position:relative;text-align:center;font-weight:700;font-size:17px;line-height:1.4}
+.stp4 b{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:#FFFFFF;font-size:20px;font-weight:800;color:#8A5A34;box-shadow:0 1px 2px rgba(30,21,15,.08),0 10px 24px rgba(30,21,15,.12),inset 0 0 0 1px #E6D8C8}
+.stp4 .bad b{background:#8A5A34;color:#FFFFFF;box-shadow:0 10px 24px rgba(138,90,52,.35)}
+.stp4 .bad span{color:#8A5A34}
+.say2{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center;margin-top:56px;text-align:left}
+.say2 figure{margin:0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 18px 40px rgba(30,21,15,.16)}
+.say2 img{width:100%;height:100%;object-fit:cover;display:block}
+.say2 figcaption{position:absolute;left:14px;bottom:14px;background:rgba(20,14,10,.78);color:#FFFFFF;font-size:14px;font-weight:600;padding:8px 12px;border-radius:99px}
+.s2a{font-size:18px;line-height:1.75;color:var(--sub);margin:0 0 18px}
+.s2q{font-size:clamp(26px,3vw,36px);line-height:1.35;font-weight:800;letter-spacing:-.02em;margin:6px 0 22px;padding-left:20px;border-left:5px solid #8A5A34}
+.s2q b{color:#8A5A34}
+.s2k{display:inline-block;margin:6px 0 0;background:#2B1F16;color:#FFFFFF;border-radius:14px;padding:14px 20px;font-size:20px;font-weight:700}
+.s2k b{color:#DDB892}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;margin-top:44px;text-align:left}
+.vsa,.vsb{border-radius:24px;padding:32px 32px 28px}
+.vsa{background:#FFFFFF;box-shadow:inset 0 0 0 1px #E6D8C8}
+.vsb{background:linear-gradient(160deg,#4A3221,#22170F);color:#FFFFFF;box-shadow:0 22px 48px rgba(30,21,15,.28)}
+.vsh{font-size:15px;font-weight:700;letter-spacing:.02em;margin:0 0 18px;color:#9A8573}
+.vsb .vsh{color:#DDB892}
+.vs ul,.vs ol{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.vs li{display:flex;align-items:center;gap:14px;padding:12px 0;font-size:18px;font-weight:600;border-bottom:1px solid #F0E7DC}
+.vsa li{color:#8E7E70}
+.vs li:last-child{border-bottom:0}
+.vsa i{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#F3ECE4;color:#A08A76;font-style:normal;font-size:13px}
+.vsb li{border-color:rgba(255,255,255,.1);font-weight:700}
+.vsb b{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#DDB892;color:#2B1F16;font-size:14px;font-weight:800}
+.vsf{margin:18px 0 0;font-size:15px;color:#9A8573}
+.vsb .vsf{color:rgba(255,255,255,.62)}
+.anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:72px;text-align:left}
+.anp{font-size:17px;line-height:1.75;color:var(--sub);margin:18px 0 0}
+.anf{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 22px 48px rgba(30,21,15,.2)}
+.anf img{width:100%;height:100%;object-fit:cover;display:block}
+.pin{position:absolute;background:#FFFFFF;color:#1C140E;border-radius:14px;padding:12px 16px;font-size:16px;font-weight:600;line-height:1.4;box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:70%}
+.pin b{display:block;font-size:13.5px;color:#8A5A34;margin-bottom:2px}
+.pin::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:#DDB892;box-shadow:0 0 0 4px rgba(221,184,146,.45)}
+.p1{left:8%;top:14%}.p1::after{right:18px;bottom:-26px}
+.p2{right:6%;top:58%}.p2::after{left:22px;top:-26px}
+.anf figcaption{position:absolute;left:14px;bottom:14px;background:rgba(20,14,10,.78);color:#FFFFFF;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px}
+@media (max-width:860px){.say2,.anat{grid-template-columns:minmax(0,1fr);gap:24px}.say2 figure{aspect-ratio:16/10}.anat{margin-top:56px}.anf{aspect-ratio:4/3}.anf img{object-position:50% 45%}.p1{top:10%}.p2{top:60%}.vs li{font-size:16px}.vsa,.vsb{padding:24px 22px 20px}}
+@media (max-width:640px){.vs{grid-template-columns:minmax(0,1fr)}.anf{aspect-ratio:1/1}}
+@media (max-width:640px){.stp4 li{font-size:14px}.stp4 b{width:44px;height:44px;font-size:17px}.stp4::before{top:21px}.vsa,.vsb{padding:24px 20px 20px}.vs li{font-size:16px}.s2a{font-size:16px}.s2k{font-size:17px}.pin{font-size:13px}}
 @media (max-width:860px){.mat{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.fb .facts dd{font-size:26px;white-space:nowrap}.fb .facts dd small{font-size:14px}}
 </style>
@@ -726,21 +769,22 @@ section.rd{background:radial-gradient(900px 620px at 92% 0%,#7A5232 0%,rgba(122,
 <p class="why">매장 테이블, 어떻게 고르고 계신가요?</p>
 <p class="pre">상담해 보면 대부분 이 순서입니다</p>
 <p class="big"><b class="h">사진과 견적 한 장</b>으로 정하십니다</p>
-<ol class="flow"><li><i class="it"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3.5"/><path d="m4 15.5 4.6-4.6 4 4 2.4-2.4 5 5"/><circle cx="15.6" cy="9.4" r="1.2"/></svg></i>사진이 예쁘다</li><li class="ar">→</li><li><i class="it"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19.5 8.5l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg></i>견적이 싸다</li><li class="ar">→</li><li><i class="it"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 11 8-7 8 7"/><path d="M6 10v9.5h12V10"/><path d="M10 19.5v-5h4v5"/></svg></i>주문</li><li class="ar">→</li><li class="bad">자리 늘릴 때 짝짝이</li></ol>
-<div class="say"><p>30년 동안 매장 테이블을 만들면서, 시장에서 완제품을 떼어 와 자기 공장 물건처럼 파는 경우를 적지 않게 봤습니다.</p><p class="sayq">이런 곳은<br><b class="u">같은 테이블을 다시 못 짭니다.</b></p><p>그래서 장사가 잘돼 자리를 늘리면, 새로 들인 자리만 짝짝이가 됩니다. 공장에서 산 가구와 도매상에서 산 가구는 첫날엔 비슷해 보입니다. 차이는 <b class="u">1년 뒤</b>에 납니다.</p></div>
+<ol class="stp4"><li><b>1</b><span>사진이 예쁘다</span></li><li><b>2</b><span>견적이 싸다</span></li><li><b>3</b><span>주문</span></li><li class="bad"><b>!</b><span>자리 늘릴 때<br>짝짝이</span></li></ol>
+<div class="say2"><figure><img src="img/g25.webp" alt="금송테이블이 납품한 식당 홀" width="1200" height="1600" loading=lazy decoding="async"><figcaption>장사가 잘되면, 자리는 늘어납니다</figcaption></figure>
+<div><p class="s2a">30년 동안 매장 테이블을 만들면서, 시장에서 완제품을 떼어 와 자기 공장 물건처럼 파는 경우를 적지 않게 봤습니다.</p>
+<p class="s2q">이런 곳은<br><b>같은 테이블을 다시 못 짭니다.</b></p>
+<p class="s2a">그래서 자리를 늘리면 새로 들인 자리만 짝짝이가 됩니다. 공장에서 산 가구와 도매상에서 산 가구는 첫날엔 비슷해 보입니다.</p>
+<p class="s2k">차이는 <b>1년 뒤</b>에 납니다</p></div></div>
 </div></section>
 
 <section class="dif"><div class="in">
 <p class="kick">금송테이블은 이렇게 다릅니다</p>
 <h2 class="mainq">사진에는<br><em>"안 보이는 것"</em>을 지킵니다</h2>
-<div class="dfa"><div><p class="dfm">이것만 보고<br><em>주문하시나요?</em></p><p class="dfk">이건 어느 업체나 사진과 문자로 보여 드릴 수 있습니다</p></div><ol class="dfo x"><li><b>1. 예쁘게 찍은 매장 사진</b><i class="dx" aria-label="이것만으로는 안 됨">✕</i></li><li><b>2. 가장 싼 견적 한 줄</b><i class="dx" aria-label="이것만으로는 안 됨">✕</i></li><li><b>3. 카탈로그 속 완제품</b><i class="dx" aria-label="이것만으로는 안 됨">✕</i></li><li><b>4. '공장 직영'이라는 문구</b><i class="dx" aria-label="이것만으로는 안 됨">✕</i></li><li><b>5. 빠른 납기 약속</b><i class="dx" aria-label="이것만으로는 안 됨">✕</i></li></ol></div>
-<div class="dfg"><div class="dfl">
-<p class="dfx">단, 그것만으로는 1년 뒤가 보이지 않습니다.</p>
-<p class="dfy"><em>상판 속과 다리</em>가<br><em>매장의 1년 뒤</em>를 정합니다.</p>
-<p class="dfz">사 와서 파는 가구점이 아니라, 직접 짜는 공장입니다</p></div>
-<div class="berg"><div class="tip"><small>사진에 보이는 것</small><span>색</span><span>모양</span><span>가격</span></div><svg class="peak" viewBox="0 0 300 140" aria-hidden="true"><defs><linearGradient id="wt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1DFC6"/><stop offset="1" stop-color="#D9B98F"/></linearGradient><linearGradient id="we" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A97C52"/><stop offset="1" stop-color="#7A5333"/></linearGradient></defs><path d="M44 92 92 52H292L244 92Z" fill="url(#wt)"/><path d="M44 92H244V112H44Z" fill="url(#we)"/><path d="M244 92 292 52V72L244 112Z" fill="#6A462A"/><path d="M76 80C120 74 170 82 222 76M98 66C140 61 196 68 262 61M62 88C110 84 160 89 236 85" fill="none" stroke="#C49A6C" stroke-width="1.3" opacity=".7"/><path d="M60 112V140M228 112V140" stroke="#3A2A1E" stroke-width="7"/></svg>
-<div class="sea"><svg viewBox="0 0 600 400" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="iw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6240"/><stop offset=".45" stop-color="#55391F"/><stop offset="1" stop-color="#22170F"/></linearGradient></defs><rect width="600" height="400" fill="url(#iw)"/><path d="M0 60C150 48 300 72 600 56M0 150C180 136 360 164 600 146M0 250C160 238 380 262 600 244M0 340C200 330 400 352 600 336" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".06"/><rect width="600" height="3" fill="#FFFFFF" opacity=".4"/></svg><small>금송테이블이 지키는 것</small><ol><li><b>01</b>상판부터 철제 다리까지 공장 직접 제작</li><li><b>02</b>공장에서 소재를 실물로 보고 선택</li><li><b>03</b>메뉴 · 장비에 맞춘 1:1 제작</li><li><b>04</b>같은 나무 · 같은 마감으로 소량 추가</li><li><b>05</b>다 들어간 금액을 먼저 안내</li></ol><p class="deep">사진에 보이는 건 상판 겉면뿐, 오래 쓰는 힘은 그 아래에서 만들어집니다</p></div></div>
-</div></div></section>
+<div class="vs"><div class="vsa"><p class="vsh">사진 · 문자로 보이는 것</p><ul><li><i>✕</i>예쁘게 찍은 매장 사진</li><li><i>✕</i>가장 싼 견적 한 줄</li><li><i>✕</i>카탈로그 속 완제품</li><li><i>✕</i>'공장 직영'이라는 문구</li><li><i>✕</i>빠른 납기 약속</li></ul><p class="vsf">이건 어느 업체나 보여 드릴 수 있습니다</p></div>
+<div class="vsb"><p class="vsh">금송테이블이 지키는 것</p><ol><li><b>01</b>상판부터 철제 다리까지 공장 직접 제작</li><li><b>02</b>공장에서 소재를 실물로 보고 선택</li><li><b>03</b>메뉴 · 장비에 맞춘 1:1 제작</li><li><b>04</b>같은 나무 · 같은 마감으로 소량 추가</li><li><b>05</b>다 들어간 금액을 먼저 안내</li></ol><p class="vsf">사 와서 파는 가구점이 아니라, 직접 짜는 공장입니다</p></div></div>
+<div class="anat"><div class="anx"><p class="dfx">단, 사진만으로는<br>1년 뒤가 보이지 않습니다.</p><p class="dfy"><em>상판 속과 다리</em>가<br><em>매장의 1년 뒤</em>를 정합니다.</p><p class="anp">사진에는 상판 겉면만 찍힙니다. 오래 쓰는 힘은 상판 속재료와 철제 프레임, 다리 위치에서 나옵니다. 금송테이블은 상판 소재와 무게에 맞춰 다리부터 정합니다.</p></div>
+<figure class="anf"><img src="img/g00.webp" alt="공장에서 막 나온 테이블 — 상판과 철제 프레임" width="1200" height="1600" loading=lazy decoding="async"><span class="pin p1"><b>사진에 찍히는 곳</b>상판 색 · 모양</span><span class="pin p2"><b>사진에 안 찍히는 곳</b>상판 속재료 · 철제 프레임 · 다리 위치</span><figcaption>출고 전 공장에서 찍은 실제 테이블</figcaption></figure></div>
+</div></section>
 
 <section class="dk c" id="grill"><div class="in">
 <p class="lb">Restaurant</p><h2>고깃집 테이블은<br><em class="u">화로 자리</em>부터 정합니다</h2>
@@ -756,7 +800,7 @@ section.rd{background:radial-gradient(900px 620px at 92% 0%,#7A5232 0%,rgba(122,
 
 <section class="wh" id="who"><div class="in">
 <p class="lb">Who?</p><h2>"산 곳이 1년 뒤에도<br><em class="u">같은 자리에 있을까요?</em>"</h2>
-<div class="kw2"><div class="kph"><img src="img/g00.webp" alt="금송테이블 공장에서 출고를 기다리는 테이블" width="1200" height="1600" loading=lazy decoding="async"><small>대구·경북 금송테이블 공장</small></div>
+<div class="kw2"><div class="kph"><img src="img/g21.webp" alt="금송테이블이 납품한 매장의 원목 테이블" width="1600" height="1200" loading=lazy decoding="async"><small>금송테이블이 납품한 매장</small></div>
 <div><blockquote>테이블은 고칠 일이 생겼을 때<br><em>연락이 닿아야 합니다.</em></blockquote>
 <p>저희 금송은 한 이름으로 30년, 그동안 1,000곳이 넘는 매장에 테이블을 보냈습니다. 학교, 학원, 음식점, 카페까지 공간도 다양합니다.</p>
 <p>나무 재단부터 출고까지 한 공장에서 합니다. 그래서 나중에 자리를 늘리셔도 같은 나무, 같은 마감으로 다시 맞춰 드릴 수 있습니다.</p>
