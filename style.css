@@ -186,7 +186,7 @@ h2 em{font-style:normal;color:var(--acct)}
 details{border-bottom:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:20px;padding:22px 4px;font-size:21px;font-weight:600}
 summary::-webkit-details-marker{display:none}
-summary .q{flex:none;font-size:24px;font-weight:700;color:#C9BBBE}summary .qt{flex:1}
+summary .q{flex:none;font-size:24px;font-weight:700;color:#C9BBBE}summary .qt{flex:1}summary h3.qt{font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}
 summary i{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:#fff;transition:transform .2s var(--ease)}details[open] summary i{transform:rotate(90deg)}
 details p{color:var(--sub);font-size:18px;padding:0 60px 28px 56px}
 
